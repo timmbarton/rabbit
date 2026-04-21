@@ -13,7 +13,7 @@
 ## Установка
 
 ```sh
-go get github.com/timmbarton/rabbit
+go get github.com/timmbarton/rabbit/v2
 ```
 
 Требования: Go 1.24+, RabbitMQ 3.11+ или LavinMQ.
@@ -27,7 +27,7 @@ import (
     "context"
     "log"
 
-    "github.com/timmbarton/rabbit"
+    "github.com/timmbarton/rabbit/v2"
 )
 
 type OrderCreated struct {
